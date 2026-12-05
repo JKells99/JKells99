@@ -2,8 +2,6 @@
 
 ### Software Development Teacher
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=JKells99&label=Profile views&color=0e75b6&style=flat" alt="JKells99" /> </p>
-
 - 🌱 I'm currently learning **Nest JS, GO **
 
 - 💬 Ask me about **Springboot **
